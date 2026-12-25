@@ -1,12 +1,13 @@
-/*
+
 body {
-    cursor: url(Star-Pointer.cur), default !important;
+    cursor: url(santa.cur), default !important;
 }
 
 button {
-    cursor: url(Star-Pointer.cur), default !important;
+    cursor: url(tonakai.cur), default !important;
 }
 
+/*
 body ::selection {
 	background-color : #6f43c096;
 }
